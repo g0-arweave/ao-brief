@@ -4,6 +4,7 @@ Readable AO development briefs, backed by public GitHub receipts.
 
 ## Briefs
 
+- [AO Weekly Synthesis - 2026-12-11](2026-12-11-weekly.md)
 - [AO Weekly Synthesis - 2026-12-04](2026-12-04-weekly.md)
 - [AO Weekly Synthesis - 2026-11-20](2026-11-20-weekly.md)
 - [AO Weekly Synthesis - 2026-11-13](2026-11-13-weekly.md)

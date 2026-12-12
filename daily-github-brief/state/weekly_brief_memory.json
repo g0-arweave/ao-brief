@@ -1,11 +1,12 @@
 {
   "global": {
-    "last_success_at": "2026-12-04T22:45:17Z"
+    "last_success_at": "2026-12-12T07:15:27Z"
   },
   "sources": {
     "sam-hyperbeam": {
-      "last_success_at": "2026-12-04T22:45:17Z",
+      "last_success_at": "2026-12-12T07:15:27Z",
       "last_seen_shas": [
+        "4d97df000c8fbd3aea1c0a8cd3f73115bc07ca1a",
         "56c529a81579e0f90e8218af62a88eda026a41bf",
         "6e3772b5f05e538922c835d9d3df035b11886abe",
         "ec23ed34948e0f53cf80d07fae91fc72ac9cd4f5",
@@ -304,11 +305,11 @@
         "73f9be85755651b163a6bfd61c110a1d29571a46",
         "fd5a62928aa3b00e0dcbfb3001c419342747d7a9",
         "90fc23a77df49c5460bb1001adf1d0c33247a95e",
-        "e66d678f354bbba873dba986a12167bad0c0a36a",
-        "d4c34e6582a9da9d3e9713332e54a095ee568242"
+        "e66d678f354bbba873dba986a12167bad0c0a36a"
       ],
-      "last_public_activity_at": "2026-11-08T01:05:44Z",
+      "last_public_activity_at": "2026-12-11T20:01:22Z",
       "recent_commit_titles": [
+        "Merge pull request #1172 from xylophonez/fix/post-chunk-json-content-type",
         "fix(arweave): cap range reads at `arweave-max-range' bytes",
         "fix(httpsig): do not repeat the hashpath as the `tag' of a signature",
         "impr(http-server): count the exceptions that the node answers requests with",
@@ -387,8 +388,7 @@
         "fix(query): find and give Ethereum and Solana owners by their raw address",
         "Merge branch 'fix/graphql-owners-filter' into edge",
         "fix(ans104): give map-bundle items and manifest members in sorted order",
-        "Merge branch 'fix/canonical-order' into edge",
-        "chore: build prometheus without the deprecated-catch warning"
+        "Merge branch 'fix/canonical-order' into edge"
       ],
       "rolling_context": "HyperBEAM previously advanced from store/index groundwork into realtime GraphQL support backed by ArLMDB snapshots, with many compatibility and correctness fixes. This week was smaller and more operational: Sam merged cleaner defaults by removing the gateway store from default opts, and lowered logging cost for large events by changing formatting behavior.",
       "current_phase": "Operational hardening after GraphQL/indexing work",
@@ -403,7 +403,7 @@
       ]
     },
     "xylophonez-profile": {
-      "last_success_at": "2026-12-04T22:45:17Z",
+      "last_success_at": "2026-12-12T07:15:27Z",
       "last_seen_shas": [
         "ff28343dc900126b3b1900a773011f12120a2642",
         "50dfa0121b9d915180273acd0f204f8d70f9143d",
@@ -630,11 +630,11 @@
       ]
     },
     "nickj202-profile": {
-      "last_success_at": "2026-12-04T22:45:17Z",
+      "last_success_at": "2026-12-12T07:15:27Z",
       "last_seen_shas": []
     },
     "lucifer0x17-profile": {
-      "last_success_at": "2026-12-04T22:45:17Z",
+      "last_success_at": "2026-12-12T07:15:27Z",
       "last_seen_shas": [
         "dddbdd3fc9fe662d129a0f55148ef2099d2749ba",
         "a5d79938bbfcfaa759ddc40a3e0a19f9464aa2ef",
@@ -650,11 +650,11 @@
       ]
     },
     "jamespiechota-profile": {
-      "last_success_at": "2026-12-04T22:45:17Z",
+      "last_success_at": "2026-12-12T07:15:27Z",
       "last_seen_shas": []
     },
     "permaweb-os": {
-      "last_success_at": "2026-12-04T22:45:17Z",
+      "last_success_at": "2026-12-12T07:15:27Z",
       "last_seen_shas": [
         "159c43a5d73e2bd974e03cbd691aabe953bf2cc0",
         "f61c424675813c065c1f1fdbe94aa94cdfcd3299",
