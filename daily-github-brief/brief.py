@@ -896,7 +896,11 @@ def update_state(
 
 
 def fallback_email(payload: dict[str, Any]) -> str:
-    lines = ["AO Daily Build Brief", f"Date: {payload.get('run_date_pt')}", ""]
+    weekly = payload.get("brief_type") == "weekly_synthesis"
+    title = "AO Weekly Synthesis" if weekly else "AO Daily Build Brief"
+    date_label = "Week ending" if weekly else "Date"
+    period = "this week" if weekly else "today"
+    lines = [title, f"{date_label}: {payload.get('run_date_pt')}", ""]
     lines.append("Short version:")
     lines.append("There was public GitHub activity to review, but the OpenAI analysis step was not available.")
     lines.append("")
@@ -929,10 +933,10 @@ def fallback_email(payload: dict[str, Any]) -> str:
                 lines.append(f"  PR context: {pr.get('title')} - {pr.get('url')}")
         lines.append("")
     lines.append("Suggested X post:")
-    lines.append("New AO-related public GitHub activity landed today. The commit evidence is in the brief.")
+    lines.append(f"New AO-related public GitHub activity landed {period}. The commit evidence is in the brief.")
     lines.append("")
     lines.append("Thread:")
-    lines.append("1/ New public commits landed today across the tracked AO-related sources.")
+    lines.append(f"1/ New public commits landed {period} across the tracked AO-related sources.")
     lines.append("2/ The useful thing to watch is what the work unlocks: faster setup, cleaner tooling, less fragile infrastructure, or more room for builders.")
     return "\n".join(lines)
 
